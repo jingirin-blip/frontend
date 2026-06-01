@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .container {
+      display: flex;
+
+      border: 10px solid red;
+      height: 300px;
+      margin: 10px;
+    }
+
+    .one {
+      border: 10px solid blue;
+    }
+
+    .two {
+      border: 10px solid green;
+    }
+
+    .three {
+      border: 10px solid pink;
+    }
+
+    .row {
+      flex-direction: row;
+    }
+
+    .column {
+      flex-direction: row;
+      justify-content: end;
+    }
+  </style>
+  <body>
+    <div class="container row">
+      <div class="one">one</div>
+      <div class="two">two</div>
+      <div class="three">three</div>
+    </div>
+
+    <div class="container column">
+      <div class="one">one</div>
+      <div class="two">two</div>
+      <div class="three">three</div>
+    </div>
+  </body>
+</html>
